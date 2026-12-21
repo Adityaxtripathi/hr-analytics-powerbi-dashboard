@@ -41,7 +41,7 @@ Insight: Cleaned raw dataset with 1,416 employee records ready for Power BI repo
 1. Clone the repository:
    ```bash
    git clone https://github.com/Adityaxtripathi/hr-analytics-powerbi-dashboard.git
-   '''
+   ```
 
 ## Conclusion
 Attrition is heavily concentrated among younger employees (26–35 years), entry-level salary slabs (up to 5K), and Research & Development roles (especially Laboratory Technicians). Focused retention programs for these segments can significantly reduce turnover.
