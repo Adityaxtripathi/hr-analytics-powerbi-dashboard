@@ -1,0 +1,20 @@
+// ==========================================
+// HR Analytics Dashboard - Key DAX Measures
+// ==========================================
+
+Total Emp Count = COUNTROWS(HR_Analytics)
+
+Attrition Count = SUM(HR_Analytics[AttritionCount])
+
+Attrition Rate =
+DIVIDE(
+    [Attrition Count],
+    [Total Emp Count],
+    0
+)
+
+Avg Emp Age = AVERAGE(HR_Analytics[Age])
+
+Avg Salary = AVERAGE(HR_Analytics[MonthlyIncome])
+
+Avg Years = AVERAGE(HR_Analytics[YearsAtCompany])
